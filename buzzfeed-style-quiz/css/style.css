@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Kanit:wght@300;400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Goldman&display=swap");
+
+body {
+  background-color: #f5eaea;
+}
+.quiz h1 {
+  text-align: center;
+  font-size: 40px;
+  font-family: Kanit;
+}
+.grid button {
+  padding-top: 10px;
+  background-color: #d3d3d3;
+}
+.grid button:hover {
+  background-color: lightslategray;
+}
+.question {
+  display: grid;
+  justify-content: center;
+  margin: auto;
+  text-align: center;
+  display: grid;
+  grid-template-columns: 400px 400px;
+  grid-row: auto auto;
+  grid-column-gap: 10px;
+  grid-row-gap: 10px;
+}
+@media (max-width: 800px) {
+  .question {
+    grid-template-columns: 1fr;
+  }
+  .title {
+    padding-bottom: 150px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  .rec {
+    width: 100%;
+  }
+}
+.grid {
+  width: 100%;
+  padding: 20px;
+  padding-top: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  font-family: sans-serif;
+}
+button:disabled {
+  pointer-events: none;
+}
+.topic button {
+  font-size: 30px;
+  width: 320px;
+  height: 320px;
+  background-color: #f16767;
+}
+.topic button:hover {
+  background-color: indianred;
+}
+.topic button:active {
+  background-color: mediumvioletred;
+}
+.finish {
+  background-color: lightpink;
+}
+.finish h2 {
+  font-size: 30px;
+}
+.result {
+  padding-top: 40px;
+  text-align: center;
+  font-size: 40px;
+  color: #f16767;
+  font-family: Goldman;
+}
+.rec {
+  padding-top: 100px;
+  width: 60%;
+  height: auto;
+  text-align: center;
+  margin: auto;
+  background-color: #ffb84c;
+}
+.rec img {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  max-width: 100%;
+  width: 300px;
+  height: auto;
+  margin: auto;
+}
+.rec h3 {
+  font-size: 30px;
+  padding: 20px;
+}
+.title {
+  width: 50%;
+  height: 200px;
+  text-align: center;
+  margin: auto;
+  background-color: #a459d1;
+}
+.title h1 {
+  padding: 70px 0px;
+  font-family: Goldman;
+  color: #f5eaea;
+}
+button.pressed {
+  background-color: #ddd;
+  box-shadow: none;
+  outline: none;
+  border: 1px solid #999;
+}
